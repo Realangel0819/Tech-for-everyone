@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>정보 찾기 테스트 웹</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            position: sticky;
+            top: 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+            text-align: center;
+            cursor: pointer;
+        }
+        nav a:hover {
+            background-color: #575757;
+        }
+        main {
+            padding: 20px;
+            padding-bottom: 70px; /* footer 높이보다 조금 크게 */
+
+        }
+        section {
+            background-color: #fff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        section h2 {
+            margin-top: 0;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: white;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: row; /* 모바일에서도 가로 유지 */
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>정보 찾기 테스트 웹</header>
+
+    <nav>
+        <a onclick="alert('홈')">홈</a>
+        <a onclick="alert('메뉴')">메뉴</a>
+        <a onclick="alert('기타')">기타</a>
+    </nav>
+
+    <main>
+        <section id="section1">
+            <h2>날씨정보</h2>
+            <p>오늘의 날씨는 맑음입니다. </p>
+        </section>
+
+        <section id="section2">
+            <h2>카페메뉴</h2>
+            <p>아메리카노</p>
+            <p>카페라떼</p>
+        </section>
+
+        <section id="section3">
+            <h2>한식메뉴</h2>
+            <ol>
+                <li>비빔밥</li>
+                <li>약과</li>
+                <li>백숙</li>
+            </ol>
+        </section>
+
+        <section id="section4">
+            <h2>오늘의 운세</h2>
+            <p>오늘은 가장 운이 좋은 날입니다.</p>
+            <button onclick="alert('정보 찾기 테스트 완료!')">행복버튼</button>
+        </section>
+    </main>
+
+    <footer>© 2025 정보 찾기 테스트 웹</footer>
+</body>
+</html>
